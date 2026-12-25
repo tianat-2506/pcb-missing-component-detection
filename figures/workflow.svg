@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="368" viewBox="0 0 1160 368" role="img" aria-labelledby="title desc">
+<title id="title">Two sources of evidence for PCB inspection</title>
+<desc id="desc">Retrieve and align a reference to predict where parts belong. Detect and classify visible components. Match the two sets and check local appearance at every expected position.</desc>
+<rect width="1160" height="368" fill="#0e2232"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="none" stroke="#95acbe" stroke-width="3">
+<path d="M307 106H349 M307 266H349 M641 106H681V266H641 M681 186H723"/>
+</g>
+<path d="M346 98l12 8-12 8z M346 258l12 8-12 8z M720 178l12 8-12 8z" fill="#95acbe"/>
+<g transform="translate(30 41)">
+<rect width="280" height="130" rx="10" fill="#183549"/>
+<text x="16" y="34" font-size="21" font-weight="bold" fill="#70E6DA">Reference retrieval</text>
+<text x="16" y="73" font-size="22" fill="#fff">Rank known boards</text>
+<text x="16" y="105" font-size="20" fill="#c3d3df">Qwen2.5-VL features</text></g>
+<g transform="translate(360 41)">
+<rect width="281" height="130" rx="10" fill="#183549"/>
+<text x="16" y="34" font-size="21" font-weight="bold" fill="#70E6DA">Alignment</text>
+<text x="16" y="73" font-size="22" fill="#fff">Project expected sites</text>
+<text x="16" y="105" font-size="20" fill="#c3d3df">SIFT + RANSAC</text></g>
+<g transform="translate(30 201)">
+<rect width="280" height="130" rx="10" fill="#183549"/>
+<text x="16" y="34" font-size="21" font-weight="bold" fill="#A6D1FD">Component detection</text>
+<text x="16" y="73" font-size="22" fill="#fff">Find visible parts</text>
+<text x="16" y="105" font-size="20" fill="#c3d3df">RT-DETR on tiled views</text></g>
+<g transform="translate(360 201)">
+<rect width="281" height="130" rx="10" fill="#183549"/>
+<text x="16" y="34" font-size="21" font-weight="bold" fill="#A6D1FD">Classification</text>
+<text x="16" y="73" font-size="22" fill="#fff">Score each crop</text>
+<text x="16" y="105" font-size="20" fill="#c3d3df">19 component classes</text></g>
+<g transform="translate(735 41)">
+<rect width="395" height="290" rx="10" fill="#e6f6f3"/>
+<g fill="#103946">
+<text x="23" y="47" font-size="26" font-weight="bold">Inspect each site</text>
+<text x="23" y="94" font-size="22">Match detections one to one.</text>
+<text x="23" y="131" font-size="22">Compare local image patches.</text>
+<text x="23" y="168" font-size="22">Check visibility and pose.</text>
+<path d="M23 196H370" stroke="#a6c8c5" stroke-width="2"/>
+<text x="23" y="233" font-size="22" font-weight="bold" fill="#006557">Flag suspected omissions</text>
+<text x="23" y="263" font-size="21">Mark unclear sites for review.</text>
+</g></g></g></svg>

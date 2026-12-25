@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="492" viewBox="0 0 1160 492" role="img" aria-labelledby="title desc">
+<title id="title">Exact counts across six iterations</title>
+<desc id="desc">On 251 labeled removal images the exact count rose from 63 to 249. Mean absolute count error fell from 4.291 to 0.008.</desc>
+<rect width="1160" height="492" fill="#f3f7f9"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#102639">
+<text x="34" y="51" font-weight="bold" font-size="32">How often did the count match?</text>
+<g font-size="21" fill="#486173">
+<text x="36" y="91">Version</text><text x="188" y="91">Share of 251 labeled removal images</text>
+<text x="917" y="91" text-anchor="end">Exact counts</text>
+<text x="1121" y="91" text-anchor="end">Count MAE</text>
+</g>
+<g transform="translate(0 112)" font-size="24" font-weight="normal">
+<text x="36" y="28">32</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="140.06" height="28" fill="#386587"/>
+<text x="917" y="28" text-anchor="end">63 / 251</text>
+<text x="1121" y="28" text-anchor="end">4.291</text></g>
+<g transform="translate(0 166)" font-size="24" font-weight="normal">
+<text x="36" y="28">33</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="297.90" height="28" fill="#386587"/>
+<text x="917" y="28" text-anchor="end">134 / 251</text>
+<text x="1121" y="28" text-anchor="end">1.068</text></g>
+<g transform="translate(0 220)" font-size="24" font-weight="normal">
+<text x="36" y="28">34</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="462.41" height="28" fill="#386587"/>
+<text x="917" y="28" text-anchor="end">208 / 251</text>
+<text x="1121" y="28" text-anchor="end">0.219</text></g>
+<g transform="translate(0 274)" font-size="24" font-weight="normal">
+<text x="36" y="28">35</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="546.88" height="28" fill="#386587"/>
+<text x="917" y="28" text-anchor="end">246 / 251</text>
+<text x="1121" y="28" text-anchor="end">0.036</text></g>
+<g transform="translate(0 328)" font-size="24" font-weight="normal">
+<text x="36" y="28">36</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="546.88" height="28" fill="#386587"/>
+<text x="917" y="28" text-anchor="end">246 / 251</text>
+<text x="1121" y="28" text-anchor="end">0.036</text></g>
+<g transform="translate(0 382)" font-size="24" font-weight="bold">
+<text x="36" y="28">37AB</text>
+<rect x="188" y="5" width="558" height="28" fill="#dce6ec"/>
+<rect x="188" y="5" width="553.55" height="28" fill="#00766c"/>
+<text x="917" y="28" text-anchor="end">249 / 251</text>
+<text x="1121" y="28" text-anchor="end">0.008</text></g>
+<text x="36" y="463" font-size="21" fill="#486173">MAE is the mean absolute difference between the predicted and recorded counts per image.</text>
+</g></svg>
